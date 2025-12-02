@@ -1,0 +1,96 @@
+/* --- GLOBALS.CSS LENGKAP & FINAL --- */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* --- LIGHT THEME --- */
+body.light {
+  background: #f0f2f5;
+  color: #000;
+}
+
+/* --- DARK THEME FIXES (FINAL) --- */
+body.dark {
+  /* BACKGROUND UTAMA HALAMAN */
+  background: #1f1f1f;
+  color: #fff;
+}
+
+/* Memastikan Layout AntD juga mengikuti warna background utama */
+body.dark .ant-layout {
+  background: #1f1f1f !important;
+}
+
+/* Styling Tabel (Header, baris, border) */
+body.dark .ant-table, 
+body.dark .ant-table-wrapper,
+body.dark .ant-pagination-item-link {
+    background-color: #262626 !important;
+    border-color: #434343 !important;
+    color: #fff !important;
+}
+
+body.dark .ant-table-thead > tr > th {
+    background-color: #262626 !important; /* Warna header tabel */
+    color: rgba(255, 255, 255, 0.85) !important;
+    border-bottom: 1px solid #434343;
+}
+
+body.dark .ant-table-tbody > tr.ant-table-row:hover > td {
+    /* Efek hover di baris */
+    background: #363636 !important;
+}
+
+body.dark .ant-table-tbody > tr > td {
+    border-color: #434343 !important;
+}
+
+/* Styling Input (Search box, Filter dropdown) */
+body.dark .ant-input,
+body.dark .ant-input-affix-wrapper,
+body.dark .ant-select:not(.ant-select-customize-input) .ant-select-selector {
+    background-color: #1f1f1f !important;
+    color: #fff !important;
+    border-color: #434343 !important;
+}
+
+/* Styling Pagination (Angka halaman) */
+body.dark .ant-pagination-item a {
+    color: #fff !important;
+}
+body.dark .ant-pagination-item-active {
+    border-color: #1890ff !important;
+}
+body.dark .ant-pagination-item-active a {
+    color: #1890ff !important;
+}
+
+/* --- STYLING UMUM --- */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.ant-card {
+  border-radius: 12px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.ant-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.ant-layout-header {
+  color: #fff;
+  font-weight: bold;
+}
+
+.ant-menu-item {
+  font-weight: 500;
+}
